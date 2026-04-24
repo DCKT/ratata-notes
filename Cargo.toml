@@ -10,7 +10,7 @@ edition = "2024"
 color-eyre = "0.6.3"
 crossterm = "0.29.0"
 ratatui = "0.30.0"
-tui-input = "0.15.0"
+tui-input = "0.15.3"
 rusqlite = { version = "0.38.0", features = ["bundled"] }
 
 
